@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Finneti — Fractional and Interim CFO leadership connecting financial performance, business transformation, technology and foresight.">
+<title>Finneti | Lead Your Business. Don't Just React to It.</title>
+<style>
+:root{
+  --navy:#142238; --navy-2:#1c304b; --orange:#d96f18; --orange-dark:#bd5d10;
+  --ink:#172538; --muted:#647184; --paper:#f4f7fa; --white:#fff;
+  --line:#dce3e9; --soft:#eaf0f4; --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6;background:#fff}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+.eyebrow{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--orange)}
+h1,h2,h3,.brand,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(3.2rem,7vw,6.4rem);line-height:.99;letter-spacing:-.045em;margin:22px 0}
+h2{font-size:clamp(2.35rem,4.3vw,4rem);line-height:1.06;letter-spacing:-.035em;margin:0 0 20px}
+h3{font-size:1.55rem;line-height:1.2;margin:0 0 12px}
+p{margin:0 0 16px}
+.lead{font-size:clamp(1.05rem,1.65vw,1.28rem);line-height:1.65;color:#344256;max-width:760px}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;border:1px solid var(--orange);padding:17px 27px;border-radius:999px;font-weight:700;transition:.2s ease;cursor:pointer}
+.btn:hover{background:var(--orange-dark);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--navy);border-color:#aebbc8}
+.btn-outline:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+header{position:absolute;z-index:10;top:0;left:0;width:100%;padding:25px 0}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{font-size:2rem;color:var(--navy);letter-spacing:-.04em}
+.nav-links{display:flex;align-items:center;gap:34px;font-size:.96rem}
+.nav-links a:not(.btn):hover{color:var(--orange)}
+.nav-links .btn{padding:13px 23px}
+.menu-toggle{display:none;background:none;border:0;color:var(--navy);font-size:1.7rem;cursor:pointer}
+.hero{min-height:760px;padding:190px 0 110px;background:var(--paper);display:flex;align-items:center;text-align:center}
+.hero-inner{max-width:1000px;margin:auto}
+.hero h1 span{display:block;color:var(--orange)}
+.hero .lead{margin:28px auto 34px;max-width:850px;font-weight:600;color:var(--navy);font-size:clamp(1.1rem,1.8vw,1.4rem)}
+.hero-meta{margin-top:26px;font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;color:#657286}
+.section{padding:112px 0}
+.section-head{max-width:680px}
+
+.experience-strip{background:#fff;padding:38px 0 42px;border-bottom:1px solid var(--line)}
+.experience-strip-inner{display:grid;grid-template-columns:1fr 1.45fr;gap:38px;align-items:center}
+.experience-strip h2{font-size:1.55rem;line-height:1.2;margin:5px 0 8px;letter-spacing:-.02em}
+.experience-strip .intro{font-size:.88rem;color:var(--muted);margin:0;max-width:360px}
+.experience-names{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:center}
+.experience-name{min-height:66px;display:flex;align-items:center;justify-content:center;text-align:center;padding:10px 8px;color:var(--navy);font-family:Georgia,'Times New Roman',serif;font-weight:700;line-height:1.12;letter-spacing:-.025em}
+.experience-name.modon{font-size:1.85rem;letter-spacing:.04em}
+.experience-name.adf{font-family:Arial,Helvetica,sans-serif;font-size:.88rem;letter-spacing:-.02em}
+.experience-name.etisalat{font-family:Arial,Helvetica,sans-serif;font-size:1.75rem;font-weight:800;letter-spacing:-.07em}
+.experience-name.alserkal{font-size:1.35rem}
+.experience-disclaimer{grid-column:2;font-size:.72rem;color:#8995a4;margin:-8px 0 0;text-align:center}
+@media(max-width:900px){
+ .experience-strip-inner{grid-template-columns:1fr;gap:20px}
+ .experience-disclaimer{grid-column:1}
+}
+@media(max-width:600px){
+ .experience-names{grid-template-columns:repeat(2,1fr);gap:8px}
+ .experience-name{min-height:58px}
+ .experience-strip{padding:30px 0}
+}
+
+.problem{background:#fff}
+.problem-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:90px;align-items:start}
+.problem-list{border-top:1px solid var(--line)}
+.problem-item{display:grid;grid-template-columns:26px 1fr;gap:16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.cross{color:var(--orange);font-size:1.2rem;font-weight:700;line-height:1.4}
+.problem-item strong{display:block;margin-bottom:5px;font-size:1.02rem}
+.problem-item p{color:var(--muted);font-size:.94rem;margin:0}
+.approach{background:var(--paper)}
+.approach-intro{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}
+.approach-intro .lead{max-width:610px}
+.dimensions{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid #cbd5df;border-bottom:1px solid #cbd5df}
+.dimension{padding:28px 22px 30px 0;position:relative}
+.dimension+.dimension{border-left:1px solid #cbd5df;padding-left:22px}
+.dimension .num{font-family:Georgia,serif;color:var(--orange);font-size:1.65rem;margin-bottom:24px}
+.dimension h3{font-family:Arial,sans-serif;font-size:1rem;font-weight:700;line-height:1.35;margin-bottom:12px}
+.dimension p{font-size:.88rem;color:var(--muted);margin:0}
+.approach-bottom{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-top:38px}
+.approach-bottom p{font-family:Georgia,serif;font-size:1.55rem;line-height:1.3;max-width:650px;margin:0}
+.profile{background:#fff}
+.profile-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center}
+.portrait{min-height:480px;background:linear-gradient(145deg,#dbe3e9,#f0f3f5);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.portrait:before{content:"";position:absolute;width:290px;height:390px;border:1px solid rgba(20,34,56,.18);border-radius:48% 48% 8px 8px;bottom:-80px;left:50%;transform:translateX(-50%)}
+.portrait-mark{font-family:Georgia,serif;font-size:5rem;color:rgba(20,34,56,.28);z-index:1}
+.portrait-note{position:absolute;bottom:20px;left:20px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#657286}
+.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:34px 0}
+.proof{border-top:2px solid var(--orange);padding-top:15px}
+.proof strong{font-family:Georgia,serif;font-size:2.5rem;line-height:1.1;display:block;color:var(--navy)}
+.proof span{display:block;color:var(--muted);font-size:.82rem;margin-top:8px}
+.profile-points{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px;margin:24px 0 30px;padding:0;list-style:none}
+.profile-points li{font-size:.91rem;color:#405066;padding-left:20px;position:relative}
+.profile-points li:before{content:"✓";position:absolute;left:0;color:var(--orange);font-weight:700}
+.experience-note{font-size:.82rem;color:var(--muted);border-left:2px solid var(--line);padding-left:14px}
+.engage{background:var(--navy);color:#fff}
+.engage .eyebrow{color:#e5a15b}
+.engage h2{color:#fff}
+.engage .lead{color:#d1dbe5}
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#40516a;border:1px solid #40516a;margin:48px 0 35px}
+.offer{background:var(--navy);padding:30px 28px;min-height:245px}
+.offer .offer-no{font-family:Georgia,serif;color:#e5a15b;font-size:1.5rem;margin-bottom:30px}
+.offer h3{font-family:Arial,sans-serif;font-size:1.08rem;font-weight:700;color:#fff}
+.offer p{color:#c2cedb;font-size:.91rem;margin:0}
+.academy-link{display:flex;justify-content:space-between;align-items:center;gap:24px;border-top:1px solid #40516a;padding:24px 0 0}
+.academy-link p{margin:0;color:#d1dbe5}
+.academy-link a{color:#f0a45e;font-weight:700;white-space:nowrap}
+.faq{background:#fff}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}
+.faq-list{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:21px 0}
+summary{cursor:pointer;list-style:none;font-weight:700;padding-right:30px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:0;top:-4px;font-size:1.5rem;color:var(--orange);font-weight:400}
+details[open] summary:after{content:"−"}
+details p{color:var(--muted);font-size:.94rem;margin:14px 30px 0 0}
+.final-cta{background:var(--paper);text-align:center;padding:100px 0}
+.final-cta .section-head{margin:0 auto}
+.final-cta .lead{margin:0 auto 30px}
+footer{background:#101d30;color:#c6d0dc;padding:38px 0}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.footer-brand{font-family:Georgia,serif;font-size:1.7rem;color:#fff}
+.footer-links{display:flex;gap:25px;font-size:.85rem}
+.footer-small{font-size:.75rem;color:#93a2b5;margin-top:18px}
+@media(max-width:900px){
+ .problem-grid,.profile-grid,.faq-grid{grid-template-columns:1fr;gap:45px}
+ .dimensions{grid-template-columns:repeat(2,1fr)}
+ .dimension{padding:24px!important;border-left:0!important}
+ .dimension:nth-child(even){border-left:1px solid #cbd5df!important}
+ .dimension:nth-child(n+3){border-top:1px solid #cbd5df}
+ .approach-intro,.approach-bottom{align-items:flex-start;flex-direction:column}
+ .offer-grid{grid-template-columns:1fr}
+ .offer{min-height:0}
+ .portrait{min-height:400px}
+}
+@media(max-width:680px){
+ .container{width:min(100% - 36px,var(--max))}
+ header{padding:18px 0}
+ .brand{font-size:1.7rem}
+ .menu-toggle{display:block}
+ .nav-links{display:none;position:absolute;top:70px;left:18px;right:18px;background:#fff;padding:22px;box-shadow:0 15px 35px rgba(20,34,56,.13);border:1px solid var(--line);flex-direction:column;align-items:stretch;gap:18px}
+ .nav-links.open{display:flex}
+ .nav-links .btn{width:100%}
+ .hero{min-height:690px;padding:145px 0 85px}
+ h1{font-size:clamp(3rem,13vw,4.5rem)}
+ .section{padding:78px 0}
+ .dimensions{grid-template-columns:1fr}
+ .dimension,.dimension:nth-child(even){border-left:0!important;border-top:1px solid #cbd5df}
+ .dimension:first-child{border-top:0}
+ .dimension .num{margin-bottom:12px}
+ .proof-grid{gap:12px}
+ .proof strong{font-size:2rem}
+ .profile-points{grid-template-columns:1fr}
+ .academy-link,.footer-row{align-items:flex-start;flex-direction:column}
+ .footer-links{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" aria-label="Finneti home">Finneti</a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" onclick="toggleMenu()">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#services">CFO Services</a>
+      <a href="#academy">Finneti Academy</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#contact">Book Your Strategy Call</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-inner">
+    <div class="eyebrow">Fractional &amp; Interim CFO | Business Transformation | Foresight</div>
+    <h1>Lead Your Business.<span>Don't Just React to It.</span></h1>
+    <p class="lead">I help CEOs connect financial performance, business operations and technology to make growth profitable and their organisations ready for what comes next.</p>
+    <a class="btn" href="#contact">Book Your Strategy Call <span aria-hidden="true">↗</span></a>
+    <div class="hero-meta">20+ years of international executive leadership</div>
+  </div>
+</section>
+
+<section class="experience-strip" aria-label="Selected corporate experience">
+  <div class="container experience-strip-inner">
+    <div>
+      <div class="eyebrow">Selected corporate experience</div>
+      <h2>Leadership experience across leading UAE organisations.</h2>
+      <p class="intro">20+ years of international executive leadership across complex business environments.</p>
+    </div>
+    <div class="experience-names" aria-label="Organisations">
+      <div class="experience-name modon">MODON</div>
+      <div class="experience-name adf">ABU DHABI<br>DUTY FREE</div>
+      <div class="experience-name etisalat">e&amp;</div>
+      <div class="experience-name alserkal">Alserkal Group</div>
+    </div>
+    <p class="experience-disclaimer">Selected corporate experience. Names are included to describe professional experience, not as client endorsements.</p>
+  </div>
+</section>
+
+<section class="section problem" id="reality">
+  <div class="container problem-grid">
+    <div class="section-head">
+      <div class="eyebrow">The business reality</div>
+      <h2>Growth becomes harder when the business stops working as one.</h2>
+      <p class="lead">The challenge is rarely one isolated number or department. It is what happens between them.</p>
+    </div>
+    <div class="problem-list">
+      <div class="problem-item"><div class="cross">✕</div><div><strong>Departments work in silos.</strong><p>Finance, Operations, Sales and Technology pursue different priorities, with no shared view of business performance.</p></div></div>
+      <div class="problem-item"><div class="cross">✕</div><div><strong>Decisions rely on outdated information.</strong><p>Leadership sees what happened, but lacks timely insight into what is changing and what needs attention.</p></div></div>
+      <div class="problem-item"><div class="cross">✕</div><div><strong>Technology moves faster than governance.</strong><p>AI and automation are introduced without clear boundaries, accountability or appropriate human oversight.</p></div></div>
+      <div class="problem-item"><div class="cross">✕</div><div><strong>Resources are committed without the full picture.</strong><p>People, capital and technology are allocated without understanding their combined impact on business goals.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section approach" id="approach">
+  <div class="container">
+    <div class="approach-intro">
+      <div class="section-head">
+        <div class="eyebrow">The Finneti approach</div>
+        <h2>One business.<br>Five connected dimensions.</h2>
+      </div>
+      <p class="lead">I connect the financial, operational, technological and organisational elements that determine how a business performs today — and how prepared it is for tomorrow.</p>
+    </div>
+    <div class="dimensions">
+      <article class="dimension"><div class="num">01</div><h3>Direction</h3><p>Align business priorities, resources and decisions with the outcomes that matter.</p></article>
+      <article class="dimension"><div class="num">02</div><h3>Performance</h3><p>Understand what drives results, where value is created or lost, and what needs to change.</p></article>
+      <article class="dimension"><div class="num">03</div><h3>Integration</h3><p>Connect departments, processes, information and accountability into one operating system.</p></article>
+      <article class="dimension"><div class="num">04</div><h3>Adaptability</h3><p>Make digital technology and AI work within clear governance and human oversight.</p></article>
+      <article class="dimension"><div class="num">05</div><h3>Future Readiness</h3><p>Anticipate change, test assumptions and prepare for different business scenarios.</p></article>
+    </div>
+    <div class="approach-bottom">
+      <p>Connected information. Aligned decisions. Clear accountability.</p>
+      <a class="btn" href="#contact">Book Your Strategy Call <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section profile" id="about">
+  <div class="container profile-grid">
+    <div class="portrait" role="img" aria-label="Portrait placeholder for Eleni Neti"><div class="portrait-mark">EN</div><div class="portrait-note">Replace with your professional portrait</div></div>
+    <div>
+      <div class="eyebrow">The person behind Finneti</div>
+      <h2>I know what it takes to make complex organisations work.</h2>
+      <p class="lead">I have spent 20+ years in executive leadership roles, working across Finance, IT, Logistics and Procurement in complex organisations and international markets.</p>
+      <p class="muted">My experience goes beyond financial management. I have led teams, built governance and finance capabilities, supported major investment decisions and worked across the functions that determine how an organisation performs.</p>
+      <div class="proof-grid">
+        <div class="proof"><strong>20+</strong><span>Years of executive leadership</span></div>
+        <div class="proof"><strong>20</strong><span>Entities under Group CFO responsibility</span></div>
+        <div class="proof"><strong>10</strong><span>Infrastructure SPVs supported with financial planning</span></div>
+      </div>
+      <ul class="profile-points">
+        <li>Finance, IT and operational leadership</li>
+        <li>Digital transformation and automation</li>
+        <li>Financial governance and business modelling</li>
+        <li>Foresight, strategy and uncertainty</li>
+      </ul>
+      <p class="experience-note">My experience includes work across MODON, Abu Dhabi Duty Free, e&amp; UAE and Alserkal Group.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section engage" id="services">
+  <div class="container">
+    <div class="eyebrow">How we work together</div>
+    <h2>Executive-level support.<br>Built around your business.</h2>
+    <p class="lead">The right level of leadership depends on your organisation, its priorities and the decisions ahead.</p>
+    <div class="offer-grid">
+      <article class="offer"><div class="offer-no">01</div><h3>Fractional CFO</h3><p>Ongoing senior financial leadership to strengthen performance, guide decisions and connect financial priorities with the needs of the business.</p></article>
+      <article class="offer"><div class="offer-no">02</div><h3>Interim CFO</h3><p>Experienced executive financial leadership during transitions, transformation or periods of critical business need.</p></article>
+      <article class="offer"><div class="offer-no">03</div><h3>Business Transformation &amp; Advisory</h3><p>Focused support for complex financial, operational, digital and organisational challenges that require joined-up thinking.</p></article>
+    </div>
+    <div class="academy-link" id="academy">
+      <p><strong>Developing the people behind performance?</strong><br>Explore executive learning and capability-building through Finneti Academy.</p>
+      <a href="#contact">Discover Finneti Academy ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="questions">
+  <div class="container faq-grid">
+    <div class="section-head">
+      <div class="eyebrow">A different kind of CFO partnership</div>
+      <h2>Questions worth asking.</h2>
+      <p class="lead">A few things CEOs often want to understand before starting a conversation.</p>
+    </div>
+    <div class="faq-list">
+      <details><summary>How is Finneti different from a traditional Fractional CFO?</summary><p>Finneti connects financial leadership with the wider business: operations, technology, organisational alignment and future readiness. The focus is not only on understanding financial results, but on improving the decisions and systems that shape them.</p></details>
+      <details><summary>How do you connect Finance, Operations and Technology?</summary><p>By aligning business priorities, performance information, processes, decision rights and accountability across functions. The aim is to give leadership a connected view of the organisation rather than a collection of separate departmental reports.</p></details>
+      <details><summary>How do you approach AI, automation and human oversight?</summary><p>We identify where automation and AI can improve work, define what requires human judgement or approval, and establish clear ownership, controls and accountability around the use of technology.</p></details>
+      <details><summary>What does working with Finneti look like?</summary><p>It starts with a conversation about your organisation, its current challenges and the decisions ahead. From there, we assess the level and type of support that would make sense — whether ongoing CFO leadership, interim support or a defined transformation engagement.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta" id="contact">
+  <div class="container section-head">
+    <div class="eyebrow">Start the conversation</div>
+    <h2>Your business needs more than financial reporting.</h2>
+    <p class="lead">It needs leadership that connects the whole picture. Let's discuss what your business needs next.</p>
+    <a class="btn" href="YOUR_BOOKING_URL">Book Your Strategy Call <span aria-hidden="true">↗</span></a>
+    <p class="muted" style="font-size:.82rem;margin-top:16px">Connect this button to your preferred booking calendar before publishing.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <a class="footer-brand" href="#home">Finneti</a>
+      <div class="footer-links"><a href="#home">Home</a><a href="#services">CFO Services</a><a href="#academy">Finneti Academy</a><a href="#contact">Contact</a><a href="#">LinkedIn</a></div>
+    </div>
+    <div class="footer-small">© <span id="year"></span> Finneti. All rights reserved. <span style="float:right">Fractional &amp; Interim CFO | Business Transformation | Foresight</span></div>
+  </div>
+</footer>
+<script>
+function toggleMenu(){
+  const nav=document.getElementById('navLinks');
+  const btn=document.querySelector('.menu-toggle');
+  const open=nav.classList.toggle('open');
+  btn.setAttribute('aria-expanded',open?'true':'false');
+  btn.textContent=open?'×':'☰';
+}
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>{
+  document.getElementById('navLinks').classList.remove('open');
+  document.querySelector('.menu-toggle').setAttribute('aria-expanded','false');
+  document.querySelector('.menu-toggle').textContent='☰';
+}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
